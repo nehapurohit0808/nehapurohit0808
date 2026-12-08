@@ -15,6 +15,7 @@ I design and build practical AI solutions end to end - from the problem statemen
 | Project | What it shows | Stack |
 |---|---|---|
 | [**GenAI Control Plane**](https://github.com/nehapurohit0808/genai-control-plane) | AI strategy as code for a (fictional) insurer: governance, data security, guardrails, grounding and FinOps on every request. **-74% model cost, 0 risk incidents**, OWASP LLM red team, plus board paper, policy and risk register | Python · Azure OpenAI · APIM AI gateway |
+| [**ISO/IEC 42001 Readiness Assessment**](https://github.com/nehapurohit0808/iso42001-readiness) | Gap analysis for a (fictional) bank against the AI management system standard: 20 weighted questions across 7 areas, readiness scores, and a capacity-limited 90-day roadmap with owners | Python · Streamlit |
 | [**AI Enablement Hub**](https://github.com/nehapurohit0808/ai-enablement-hub) | One front door for AI in a company: idea intake, value/feasibility/risk prioritisation, AI register mapped to Australia's Guidance for AI Adoption, benefits tracking and a board pack | Python · Azure OpenAI · Streamlit |
 | [**Harbour Bank AI Operations Hub**](https://github.com/nehapurohit0808/harbour-bank-ai-ops-hub) | One AI pipeline for scam reports, complaints and home-loan documents at a (fictional) bank: PII masking, triage, RG 271 deadline clock, human-in-the-loop dashboard, run as a gated SDLC with business case and AI governance | Azure AI Foundry · Python · Streamlit |
 
