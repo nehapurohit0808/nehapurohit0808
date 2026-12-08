@@ -5,7 +5,7 @@
 I design and build practical AI solutions end to end — from the problem statement and business case to architecture, evaluation, governance and a working product — and I teach others to do the same. My focus: AI that is grounded, secure, measurable and worth paying for.
 
 - 🧠 **Strategy × build:** AI operating models, business cases, governance, data security, AI FinOps
-- 🛠️ **Engineering:** RAG, agents, evaluation, guardrails, Azure AI Foundry, Python, Streamlit
+- 🛠️ **Engineering:** RAG, agents, text-to-SQL, vector search, evaluation, guardrails · Azure AI Foundry and Google Cloud (Gemini, BigQuery)
 - ⚙️ **Automation:** Copilot Studio, Power Automate, Microsoft 365
 
 ---
@@ -25,6 +25,8 @@ I design and build practical AI solutions end to end — from the problem statem
 | [**JayBee Store Assistant (RAG)**](https://github.com/nehapurohit0808/jaybee-rag-assistant) | Production-style RAG for retail staff: cited answers, role-based access inside the vector query, freshness control, guardrails, 14-test golden + red-team evaluation, LLM-as-judge | Azure OpenAI · ChromaDB · Entra ID · Streamlit |
 | [**ANB People Assistant (Azure AI Search)**](https://github.com/nehapurohit0808/anb-people-assistant) | HR RAG for a (fictional) bank: hybrid search + semantic ranker, role and freshness filters inside the query, relevance gate, 7/7 golden tests at 3.3 s avg | Azure AI Search · Azure OpenAI · Entra ID |
 | [**Grocery Replenishment Copilot**](https://github.com/nehapurohit0808/grocery-replenishment-copilot) | Forecasts and draft orders for independent grocers: 19.6% more accurate than naive, 53% fewer lost sales than habit, with an AI agent briefing buyers who approve every order | Python · Azure OpenAI agent · Streamlit |
+| [**Suburb Insights Chatbot**](https://github.com/nehapurohit0808/suburb-insights-chatbot) | Plain-English questions over a data warehouse: Gemini writes SQL, a guard blocks unsafe queries (12/12 attacks), answers built only from returned rows, plan tiers, execution-accuracy eval | Gemini · LangChain · BigQuery · Streamlit |
+| [**Suburb Lookalike Finder**](https://github.com/nehapurohit0808/suburb-lookalike-finder) | "Find suburbs like this one": KPIs fused with text embeddings in a FAISS index. Hybrid beats either alone (precision@10 0.929 vs 0.859) | Gemini embeddings · FAISS · Streamlit |
 
 ### ⚙️ AI automation: Copilot Studio & Power Platform
 
