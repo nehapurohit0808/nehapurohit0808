@@ -35,6 +35,10 @@ I design and build practical AI solutions end to end — from the problem statem
 | [**Vision AI: Image Intelligence**](https://github.com/nehapurohit0808/vision-ai-image-intelligence) | Image analysis, OCR, custom classifier and object detector |
 | [**LLM Foundations Playground**](https://github.com/nehapurohit0808/llm-foundations-playground) | Tokens, embeddings, attention, hallucination, few-shot, RAG, vector DB, local LLM |
 
+### 🎓 Certifications
+![AZ-900](https://img.shields.io/badge/Microsoft-AZ--900%20Azure%20Fundamentals-0078D4?logo=microsoftazure&logoColor=white)
+![AZ-104](https://img.shields.io/badge/Microsoft-AZ--104%20Azure%20Administrator-0078D4?logo=microsoftazure&logoColor=white)
+
 ### 🧰 Tools
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
 ![Azure](https://img.shields.io/badge/-Azure%20AI-0078D4?logo=microsoftazure&logoColor=white)
