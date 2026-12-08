@@ -66,6 +66,9 @@ I design and build practical AI solutions end to end — from the problem statem
 ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![Copilot Studio](https://img.shields.io/badge/-Copilot%20Studio-742774)
 ![Power Automate](https://img.shields.io/badge/-Power%20Automate-0066FF?logo=powerautomate&logoColor=white)
+![Gemini](https://img.shields.io/badge/-Gemini-8E75B2?logo=googlegemini&logoColor=white)
+![BigQuery](https://img.shields.io/badge/-BigQuery-669DF6?logo=googlebigquery&logoColor=white)
+![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?logo=langchain&logoColor=white)
 
 ### 🤝 Connect
 [LinkedIn](https://www.linkedin.com/in/neha-purohit08)
