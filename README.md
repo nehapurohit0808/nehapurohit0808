@@ -55,9 +55,24 @@ I design and build practical AI solutions end to end — from the problem statem
 
 </details>
 
-### 🎓 Certifications
+### 🎓 Certifications & learning
 ![AZ-900](https://img.shields.io/badge/Microsoft-AZ--900%20Azure%20Fundamentals-0078D4?logo=microsoftazure&logoColor=white)
 ![AZ-104](https://img.shields.io/badge/Microsoft-AZ--104%20Azure%20Administrator-0078D4?logo=microsoftazure&logoColor=white)
+
+📚 **Microsoft Learn hands-on labs completed** (Microsoft Foundry)
+
+| Area | Labs |
+|---|---|
+| **Generative AI apps** | [Prepare for an AI development project](https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/Exercises/01-Explore-ai-studio.html) · [Create a generative AI chat app](https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/Exercises/03-foundry-sdk.html) · [Create a generative AI app that uses tools](https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/Exercises/04a-use-own-data.html) · [Apply guardrails to prevent harmful content](https://microsoftlearning.github.io/mslearn-ai-studio/Instructions/Exercises/06-Explore-content-filters.html) |
+| **AI agents** | [Build and deploy an AI agent](https://microsoftlearning.github.io/mslearn-ai-agents/Instructions/Exercises/01-build-agent-portal-and-vscode.html) · [Integrate an AI agent with Foundry IQ](https://microsoftlearning.github.io/mslearn-ai-agents/Instructions/Exercises/04-integrate-agent-with-foundry-iq.html) · [Build a workflow in Microsoft Foundry](https://microsoftlearning.github.io/mslearn-ai-agents/Instructions/Exercises/06-build-workflow-ms-foundry.html) |
+| **GenAIOps** | [Monitor and trace a generative AI agent](https://microsoftlearning.github.io/mslearn-genaiops/docs/05-monitoring-tracing.html) |
+| **Vision & language** | [Generate images with AI](https://microsoftlearning.github.io/mslearn-ai-vision/Instructions/Exercises/02-generate-image.html) · [Translate text and speech](https://microsoftlearning.github.io/mslearn-ai-language/Instructions/Exercises/07-translation.html) |
+
+### 🧠 Skills
+- **AI strategy & governance:** AI operating models · business cases & benefits tracking · AI risk & governance · responsible AI · data security · AI FinOps
+- **AI engineering:** RAG · AI agents & workflows · MCP & multi-agent · text-to-SQL · vector search & embeddings · evaluation · guardrails · tracing & monitoring
+- **Automation:** Copilot Studio · Power Automate · Dataverse · AI Builder
+- **Leadership:** program & change leadership · stakeholder engagement · operating rhythm & delivery
 
 ### 🧰 Tools
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
