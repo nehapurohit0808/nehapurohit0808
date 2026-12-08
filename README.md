@@ -16,6 +16,7 @@ I design and build practical AI solutions end to end — from the problem statem
 |---|---|---|
 | [**Harbour Bank AI Operations Hub**](https://github.com/nehapurohit0808/harbour-bank-ai-ops-hub) | One AI pipeline for scam reports, complaints and home-loan documents at a (fictional) bank — PII masking, triage, RG 271 deadline clock, human-in-the-loop dashboard, run as a gated SDLC with business case and AI governance | Azure AI Foundry · Python · Streamlit |
 | [**JayBee Store Assistant (RAG)**](https://github.com/nehapurohit0808/jaybee-rag-assistant) | Production-style RAG for retail staff: cited answers, role-based access inside the vector query, freshness control, guardrails, 14-test golden + red-team evaluation, LLM-as-judge | Azure OpenAI · ChromaDB · Entra ID · Streamlit |
+| [**ANB People Assistant (Azure AI Search)**](https://github.com/nehapurohit0808/anb-people-assistant) | HR RAG for a (fictional) bank: hybrid search + semantic ranker, role and freshness filters inside the query, relevance gate, 7/7 golden tests at 3.3 s avg | Azure AI Search · Azure OpenAI · Entra ID |
 | [**IT Helpdesk Agent**](https://github.com/nehapurohit0808/copilot-studio-it-helpdesk-agent) | Low-code agent that answers from a knowledge base and raises Planner tickets, published to Teams and M365 Copilot | Copilot Studio · Power Automate · Planner |
 
 ### 🧰 Tools
