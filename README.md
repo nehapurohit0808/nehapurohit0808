@@ -1,6 +1,6 @@
 ### Hi, I'm Neha 👋
 
-**Head of AI Engineering · building AI systems and the strategy around them**
+**Chief of Staff · AI Engineering Program Lead · building AI systems and the strategy around them**
 
 I design and build practical AI solutions end to end — from the problem statement and business case to architecture, evaluation, governance and a working product — and I teach others to do the same. My focus: AI that is grounded, secure, measurable and worth paying for.
 
@@ -17,8 +17,21 @@ I design and build practical AI solutions end to end — from the problem statem
 | [**Harbour Bank AI Operations Hub**](https://github.com/nehapurohit0808/harbour-bank-ai-ops-hub) | One AI pipeline for scam reports, complaints and home-loan documents at a (fictional) bank — PII masking, triage, RG 271 deadline clock, human-in-the-loop dashboard, run as a gated SDLC with business case and AI governance | Azure AI Foundry · Python · Streamlit |
 | [**JayBee Store Assistant (RAG)**](https://github.com/nehapurohit0808/jaybee-rag-assistant) | Production-style RAG for retail staff: cited answers, role-based access inside the vector query, freshness control, guardrails, 14-test golden + red-team evaluation, LLM-as-judge | Azure OpenAI · ChromaDB · Entra ID · Streamlit |
 | [**ANB People Assistant (Azure AI Search)**](https://github.com/nehapurohit0808/anb-people-assistant) | HR RAG for a (fictional) bank: hybrid search + semantic ranker, role and freshness filters inside the query, relevance gate, 7/7 golden tests at 3.3 s avg | Azure AI Search · Azure OpenAI · Entra ID |
-| [**Azure AI Engineering Labs**](https://github.com/nehapurohit0808/azure-ai-engineering-labs) | 60+ runnable labs in 9 modules: LLM fundamentals, agents and tool calling, tracing, content safety, Semantic Kernel, vision, language and speech, document intelligence, MCP and A2A multi-agent | Azure AI Foundry · AI Search · Vision · Speech · Language |
 | [**IT Helpdesk Agent**](https://github.com/nehapurohit0808/copilot-studio-it-helpdesk-agent) | Low-code agent that answers from a knowledge base and raises Planner tickets, published to Teams and M365 Copilot | Copilot Studio · Power Automate · Planner |
+
+### 🧪 Azure AI capability projects
+
+| Project | What it covers |
+|---|---|
+| [**MCP Agents & Knowledge Mining**](https://github.com/nehapurohit0808/mcp-agents-knowledge-mining) | Enriched Azure AI Search over PDFs, agents on remote and custom MCP servers, A2A multi-agent |
+| [**Foundry Agents Toolkit**](https://github.com/nehapurohit0808/foundry-agents-toolkit) | Function tools, code-interpreter data analysis, web and file search (Responses API) |
+| [**Multi-Agent Feedback Pipeline**](https://github.com/nehapurohit0808/multi-agent-feedback-pipeline) | Three-agent pipeline on Microsoft Agent Framework; Semantic Kernel plugins |
+| [**AI Guardrails: Content Safety**](https://github.com/nehapurohit0808/ai-guardrails-content-safety) | Harm severity, blocklists, PII and image moderation |
+| [**LLM Tracing & Prompt Flow**](https://github.com/nehapurohit0808/llm-tracing-promptflow) | OpenTelemetry tracing to Application Insights; Prompt Flow chat with sources |
+| [**Smart Document Extraction**](https://github.com/nehapurohit0808/smart-document-extraction) | Business cards and invoices to JSON with Document Intelligence and Content Understanding |
+| [**Voice & Language AI**](https://github.com/nehapurohit0808/voice-and-language-ai) | NER, PII, sentiment, summarisation; voice bot, live translation, GPT TTS and transcription |
+| [**Vision AI: Image Intelligence**](https://github.com/nehapurohit0808/vision-ai-image-intelligence) | Image analysis, OCR, custom classifier and object detector |
+| [**LLM Foundations Playground**](https://github.com/nehapurohit0808/llm-foundations-playground) | Tokens, embeddings, attention, hallucination, few-shot, RAG, vector DB, local LLM |
 
 ### 🧰 Tools
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
