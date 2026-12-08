@@ -4,26 +4,40 @@
 
 I design and build practical AI solutions end to end — from the problem statement and business case to architecture, evaluation, governance and a working product — and I teach others to do the same. My focus: AI that is grounded, secure, measurable and worth paying for.
 
-- 🧠 **Strategy × build:** business cases, options analysis, kill/scale criteria, responsible-AI governance
+- 🧠 **Strategy × build:** AI operating models, business cases, governance, data security, AI FinOps
 - 🛠️ **Engineering:** RAG, agents, evaluation, guardrails, Azure AI Foundry, Python, Streamlit
 - ⚙️ **Automation:** Copilot Studio, Power Automate, Microsoft 365
 
 ---
 
-### 📌 Featured projects
+### 🧭 AI strategy & governance
 
 | Project | What it shows | Stack |
 |---|---|---|
-| [**Harbour Bank AI Operations Hub**](https://github.com/nehapurohit0808/harbour-bank-ai-ops-hub) | One AI pipeline for scam reports, complaints and home-loan documents at a (fictional) bank — PII masking, triage, RG 271 deadline clock, human-in-the-loop dashboard, run as a gated SDLC with business case and AI governance | Azure AI Foundry · Python · Streamlit |
+| [**GenAI Control Plane**](https://github.com/nehapurohit0808/genai-control-plane) | AI strategy as code for a (fictional) insurer: governance, data security, guardrails, grounding and FinOps on every request. **-74% model cost, 0 risk incidents**, OWASP LLM red team, plus board paper, policy and risk register | Python · Azure OpenAI · APIM AI gateway |
+| [**AI Enablement Hub**](https://github.com/nehapurohit0808/ai-enablement-hub) | One front door for AI in a company: idea intake, value/feasibility/risk prioritisation, AI register mapped to Australia's Guidance for AI Adoption, benefits tracking and a board pack | Python · Azure OpenAI · Streamlit |
+| [**Harbour Bank AI Operations Hub**](https://github.com/nehapurohit0808/harbour-bank-ai-ops-hub) | One AI pipeline for scam reports, complaints and home-loan documents at a (fictional) bank: PII masking, triage, RG 271 deadline clock, human-in-the-loop dashboard, run as a gated SDLC with business case and AI governance | Azure AI Foundry · Python · Streamlit |
+
+### 🤖 AI engineering: RAG, agents and decision support
+
+| Project | What it shows | Stack |
+|---|---|---|
 | [**JayBee Store Assistant (RAG)**](https://github.com/nehapurohit0808/jaybee-rag-assistant) | Production-style RAG for retail staff: cited answers, role-based access inside the vector query, freshness control, guardrails, 14-test golden + red-team evaluation, LLM-as-judge | Azure OpenAI · ChromaDB · Entra ID · Streamlit |
 | [**ANB People Assistant (Azure AI Search)**](https://github.com/nehapurohit0808/anb-people-assistant) | HR RAG for a (fictional) bank: hybrid search + semantic ranker, role and freshness filters inside the query, relevance gate, 7/7 golden tests at 3.3 s avg | Azure AI Search · Azure OpenAI · Entra ID |
-| [**AI Enablement Hub**](https://github.com/nehapurohit0808/ai-enablement-hub) | One front door for AI in a company: idea intake, value/feasibility/risk prioritisation, AI register mapped to Australia's Guidance for AI Adoption, benefits tracking and a board pack | Python · Azure OpenAI · Streamlit |
 | [**Grocery Replenishment Copilot**](https://github.com/nehapurohit0808/grocery-replenishment-copilot) | Forecasts and draft orders for independent grocers: 19.6% more accurate than naive, 53% fewer lost sales than habit, with an AI agent briefing buyers who approve every order | Python · Azure OpenAI agent · Streamlit |
-| [**Care Agent: Complaints & Refunds**](https://github.com/nehapurohit0808/customer-care-refunds-agent) | Copilot Studio agent for a (fictional) retailer: AI classification where safety always wins, Australian Consumer Law remedy rules, tiered refund approvals in Teams, SLA and ACCC report clock | Copilot Studio · Power Automate · Dataverse · AI Builder |
+
+### ⚙️ AI automation: Copilot Studio & Power Platform
+
+| Project | What it shows | Stack |
+|---|---|---|
+| [**Care Agent: Complaints & Refunds**](https://github.com/nehapurohit0808/customer-care-refunds-agent) | Agent for a (fictional) retailer: AI classification where safety always wins, Australian Consumer Law remedy rules, tiered refund approvals in Teams, SLA and ACCC report clock | Copilot Studio · Power Automate · Dataverse · AI Builder |
 | [**Weekly Pulse: AI Leadership Reporting**](https://github.com/nehapurohit0808/leadership-pulse-reporting) | Monday KPI digest in Teams with AI commentary checked against the numbers, plus an agent that answers "why did X drop?" with region and driver breakdowns | Power Automate · Office Scripts · Copilot Studio · AI Builder |
 | [**IT Helpdesk Agent**](https://github.com/nehapurohit0808/copilot-studio-it-helpdesk-agent) | Low-code agent that answers from a knowledge base and raises Planner tickets, published to Teams and M365 Copilot | Copilot Studio · Power Automate · Planner |
 
 ### 🧪 Azure AI capability projects
+
+<details>
+<summary>Nine hands-on builds across agents, MCP, multi-agent, guardrails, tracing, vision, speech and documents (click to expand)</summary>
 
 | Project | What it covers |
 |---|---|
@@ -37,6 +51,8 @@ I design and build practical AI solutions end to end — from the problem statem
 | [**Vision AI: Image Intelligence**](https://github.com/nehapurohit0808/vision-ai-image-intelligence) | Image analysis, OCR, custom classifier and object detector |
 | [**LLM Foundations Playground**](https://github.com/nehapurohit0808/llm-foundations-playground) | Tokens, embeddings, attention, hallucination, few-shot, RAG, vector DB, local LLM |
 
+</details>
+
 ### 🎓 Certifications
 ![AZ-900](https://img.shields.io/badge/Microsoft-AZ--900%20Azure%20Fundamentals-0078D4?logo=microsoftazure&logoColor=white)
 ![AZ-104](https://img.shields.io/badge/Microsoft-AZ--104%20Azure%20Administrator-0078D4?logo=microsoftazure&logoColor=white)
@@ -48,7 +64,6 @@ I design and build practical AI solutions end to end — from the problem statem
 ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![Copilot Studio](https://img.shields.io/badge/-Copilot%20Studio-742774)
 ![Power Automate](https://img.shields.io/badge/-Power%20Automate-0066FF?logo=powerautomate&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 
 ### 🤝 Connect
 [LinkedIn](https://www.linkedin.com/in/neha-purohit08)
