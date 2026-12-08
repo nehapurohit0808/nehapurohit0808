@@ -2,7 +2,7 @@
 
 **Chief of Staff · AI Engineering Program Lead · building AI systems and the strategy around them**
 
-I design and build practical AI solutions end to end — from the problem statement and business case to architecture, evaluation, governance and a working product — and I teach others to do the same. My focus: AI that is grounded, secure, measurable and worth paying for.
+I design and build practical AI solutions end to end - from the problem statement and business case to architecture, evaluation, governance and a working product - and I teach others to do the same. My focus: AI that is grounded, secure, measurable and worth paying for.
 
 - 🧠 **Strategy × build:** AI operating models, business cases, governance, data security, AI FinOps
 - 🛠️ **Engineering:** RAG, agents, text-to-SQL, vector search, evaluation, guardrails · Azure AI Foundry and Google Cloud (Gemini, BigQuery)
