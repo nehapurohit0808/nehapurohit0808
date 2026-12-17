@@ -5,7 +5,7 @@
 I design and build practical AI solutions end to end - from the problem statement and business case to architecture, evaluation, governance and a working product - and I teach others to do the same. My focus: AI that is grounded, secure, measurable and worth paying for.
 
 - 🧠 **Strategy × build:** AI operating models, business cases, governance, data security, AI FinOps
-- 🛠️ **Engineering:** RAG, agents, text-to-SQL, vector search, evaluation, guardrails · Azure AI Foundry and Google Cloud (Gemini, BigQuery)
+- 🛠️ **Engineering:** RAG, agents, text-to-SQL, vector search, evaluation, guardrails · Azure AI Foundry and Google Cloud (BigQuery)
 - ⚙️ **Automation:** Copilot Studio, Power Automate, Microsoft 365
 
 ---
@@ -85,9 +85,7 @@ I design and build practical AI solutions end to end - from the problem statemen
 ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![Copilot Studio](https://img.shields.io/badge/-Copilot%20Studio-742774)
 ![Power Automate](https://img.shields.io/badge/-Power%20Automate-0066FF?logo=powerautomate&logoColor=white)
-![Gemini](https://img.shields.io/badge/-Gemini-8E75B2?logo=googlegemini&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/-BigQuery-669DF6?logo=googlebigquery&logoColor=white)
-![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?logo=langchain&logoColor=white)
 
 ### 🤝 Connect
 [LinkedIn](https://www.linkedin.com/in/neha-purohit08)
